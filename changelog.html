@@ -2,36 +2,80 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Historique des versions - Assistant Éducatif</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Versions – Assistant Éducatif</title>
+    <meta name="description" content="Historique des versions d’Assistant Éducatif.">
+    <meta name="theme-color" content="#F3F7F4">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<a class="skip" href="#contenu">Aller au contenu</a>
+
 <header>
-    <h1>Historique des versions</h1>
-    <a href="help.html" class="button">Retour</a>
+    <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="" width="40" height="40">
+        Assistant Éducatif
+    </a>
+    <nav aria-label="Pages du site">
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="features.html">Activités</a></li>
+            <li><a href="help.html" aria-current="page">Aide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Confidentialité</a></li>
+        </ul>
+    </nav>
 </header>
 
-<div class="container">
-    <h2>Version actuelle</h2>
+<main id="contenu">
+<h1>Historique des versions</h1>
 
-    <!-- Dernières versions (toujours visibles) -->
-    <div class="release-card">
-        <h3>v1.0.9 – 04 Février 2026</h3>
-        <ul>
-            <li>Correction mineurs.</li>
+    <section class="card">
+        <h2>Version 1.2.0 – Décembre 2026</h2>
+
+        <h3>Nouveautés</h3>
+        <ul class="list">
+            <li>Une nouvelle présentation, plus calme et plus lisible.</li>
+            <li>« Mon planning » : la semaine de chaque élève.</li>
+            <li>« Calcul et monnaie » : monnaie, opérations et tables.</li>
+            <li>« Motricité » : cinq jeux, dont 50 labyrinthes, 50 niveaux de couleurs et 50 dessins en points à relier.</li>
+            <li>« Jeux » : puzzle, lettres dans l’ordre, memory et image à nettoyer.</li>
+            <li>La roue, à côté des dés.</li>
+            <li>« Quizzy » : un quiz à plusieurs sur le Wi-Fi de la classe.</li>
+            <li>L’écriture en français, en plus de l’anglais.</li>
         </ul>
-    </div>
 
-    
-    <!-- Archives masquées -->
-    <details class="release-archive">
-        <summary>Afficher les versions précédentes</summary>
+        <h3>Changements</h3>
+        <ul class="list">
+            <li>L’écriture est réorganisée, avec les mêmes écrans en français et en anglais.</li>
+            <li>L’application ne contient pas de publicité.</li>
+        </ul>
 
-        <details class="release-card" >
+        <h3 class="fix">Corrections</h3>
+        <ul class="list">
+            <li>Minuteur : « Démarrer » relance un décompte terminé.</li>
+        </ul>
+    </section>
+
+    <details class="card">
+        <summary>Versions précédentes</summary>
+        <div class="release-card">
+            <h3>v1.1.0 – 29 Avril 2026</h3>
+            <ul class="list">
+                <li>Ajout de l’écriture en anglais.</li>
+                <li>Mise à jour visuelle.</li>
+            </ul>
+        </div>
+
+        <details class="release-card">
+            <summary>v1.0.9 – 04 Février 2026</summary>
+            <ul class="list"><li>Corrections mineures.</li></ul>
+        </details>
+<details class="release-card">
             <summary>v1.0.8 – 04 Février 2026</summary>
-            <ul>
+            <ul class="list">
                 <li>Amélioration ergonomie interface.</li>
                 <li>Ajout de l'aléatoire avec des dès.</li>
             </ul>
@@ -41,9 +85,9 @@
             </p>
         </details>
 
-        <details class="release-card" >
+        <details class="release-card">
             <summary>v1.0.7 – 14 Janvier 2026</summary>
-            <ul>
+            <ul class="list">
                 <li>Ajout du menu principal.</li>
             </ul>
             <p class="fix"><strong>Correction :</strong><br>
@@ -52,9 +96,9 @@
             </p>
         </details>
 
-        <details class="release-card" >
+        <details class="release-card">
             <summary>v1.0.6 – 14 Janvier 2026</summary>
-            <ul>
+            <ul class="list">
                 <li>Ajout du menu principal.</li>
             </ul>
             <p class="fix"><strong>Correction :</strong><br>
@@ -66,9 +110,9 @@
             </p>
         </details>
 
-        <details class="release-card" >
+        <details class="release-card">
             <summary>v1.0.5 – 13 Janvier 2026</summary>
-            <ul>
+            <ul class="list">
                 <li>Ajout du thème coloré par pastilles.</li>
                 <li>Mise à jour de l’interface du minuteur.</li>
             </ul>
@@ -89,30 +133,30 @@
 
         <details class="release-card">
             <summary>v1.0.3 – 11 Janvier 2026</summary>
-            <ul>
+            <ul class="list">
                 <li>Lancement initial.</li>
             </ul>
         </details>
 
         <details class="release-card">
             <summary>v1.0.2 – 10 Janvier 2026</summary>
-            <ul>
+            <ul class="list">
                 <li>Corrections mineures.</li>
             </ul>
         </details>
 
         <details class="release-card">
             <summary>v1.0.1 – 10 Janvier 2026</summary>
-            <ul>
+            <ul class="list">
                 <li>Ajout du projet.</li>
             </ul>
         </details>
-
     </details>
-</div>
+</main>
 
 <footer>
-    © 2026 Assistant Éducatif – Tous droits réservés
+    <p>© 2026 Assistant Éducatif – Tous droits réservés</p>
+    <p><a href="changelog.html">Versions</a> · <a href="privacy.html">Confidentialité</a> · <a href="fonts/OFL.txt">Licence de la police</a></p>
 </footer>
 
 </body>

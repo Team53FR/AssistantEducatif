@@ -2,38 +2,71 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Aide - Assistant Éducatif</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aide – Assistant Éducatif</title>
+    <meta name="description" content="Aide à l’utilisation d’Assistant Éducatif.">
+    <meta name="theme-color" content="#F3F7F4">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<a class="skip" href="#contenu">Aller au contenu</a>
+
 <header>
-    <h1>Aide & Utilisation</h1>
-    <nav>
-        <a href="index.html">Accueil</a>
-        <a href="features.html">Fonctionnalités</a>
-        <a href="help.html">Aide</a>
-        <a href="contact.html">Contact</a>
-        <a href="privacy.html">Confidentialité</a>
+    <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="" width="40" height="40">
+        Assistant Éducatif
+    </a>
+    <nav aria-label="Pages du site">
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="features.html">Activités</a></li>
+            <li><a href="help.html" aria-current="page">Aide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Confidentialité</a></li>
+        </ul>
     </nav>
 </header>
 
-<div class="container">
-    <div class="section">
-        <h2>Support</h2>
-        <p>
-            En cas de problème, contactez-nous via la page contact.
-        </p>
-    </div>
-    
-    <div class="section">
-        <a href="changelog.html" class="button">Informations versions</a>
-    </div>    
-</div>
+<main id="contenu">
+<h1>Aide</h1>
+    <details class="card">
+        <summary>Comment revenir en arrière ?</summary>
+        <p>La flèche en haut à gauche, ou le bouton retour d’Android, ramène à l’écran précédent.</p>
+    </details>
+    <details class="card">
+        <summary>Comment choisir un niveau en motricité ?</summary>
+        <p>Dans un jeu, touchez « Niveaux » en bas de l’écran, puis un numéro. Les ronds pleins sont les niveaux déjà réussis sur cet appareil.</p>
+    </details>
+    <details class="card">
+        <summary>Les élèves ne trouvent pas la salle Quizzy.</summary>
+        <p>Vérifiez que tous les appareils sont sur le même réseau Wi-Fi et que le code est bien recopié. Certains réseaux d’établissement empêchent les appareils de communiquer entre eux : un partage de connexion depuis un téléphone peut alors dépanner.</p>
+    </details>
+    <details class="card">
+        <summary>Comment préparer le planning d’un élève ?</summary>
+        <p>Ouvrez « Mon planning », ajoutez l’élève, choisissez un jour puis ajoutez les activités avec leurs heures.</p>
+    </details>
+    <details class="card">
+        <summary>Où sont enregistrées les informations ?</summary>
+        <p>Sur l’appareil uniquement. Voir la page <a href="privacy.html">Confidentialité</a>.</p>
+    </details>
+    <details class="card">
+        <summary>L’application fonctionne-t-elle sans Internet ?</summary>
+        <p>Oui. Seul Quizzy a besoin d’un réseau local pour relier les appareils entre eux.</p>
+    </details>
+
+    <section class="card">
+        <h2>Un problème persiste ?</h2>
+        <p>Écrivez-nous, en précisant le modèle de l’appareil et la version de l’application.</p>
+        <a class="button" href="contact.html">Nous contacter</a>
+        <a class="button secondary" href="changelog.html">Historique des versions</a>
+    </section>
+</main>
 
 <footer>
-    © 2026 Assistant Éducatif – Tous droits réservés
+    <p>© 2026 Assistant Éducatif – Tous droits réservés</p>
+    <p><a href="changelog.html">Versions</a> · <a href="privacy.html">Confidentialité</a> · <a href="fonts/OFL.txt">Licence de la police</a></p>
 </footer>
 
 </body>

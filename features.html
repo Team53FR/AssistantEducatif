@@ -2,77 +2,196 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Fonctionnalités - Assistant Éducatif</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activités – Assistant Éducatif</title>
+    <meta name="description" content="Le détail des huit activités d’Assistant Éducatif.">
+    <meta name="theme-color" content="#F3F7F4">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<a class="skip" href="#contenu">Aller au contenu</a>
+
 <header>
-    <h1>Fonctionnalités</h1>
-    <nav>
-        <a href="index.html">Accueil</a>
-        <a href="features.html">Fonctionnalités</a>
-        <a href="help.html">Aide</a>
-        <a href="contact.html">Contact</a>
-        <a href="privacy.html">Confidentialité</a>
+    <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="" width="40" height="40">
+        Assistant Éducatif
+    </a>
+    <nav aria-label="Pages du site">
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="features.html" aria-current="page">Activités</a></li>
+            <li><a href="help.html">Aide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Confidentialité</a></li>
+        </ul>
     </nav>
 </header>
 
-<div class="container">
-    <div class="section">
-        <h2>Minuteur Coloré – Suivez votre temps de manière intuitive</h2>
-        <p>
-            Notre application intègre un minuteur visuel et interactif conçu pour vous aider à gérer votre temps facilement et de manière ludique. Voici comment il fonctionne :
-        </p>
-        <ul>
-            <li>Réglage du temps :</li>
-            <p>
-                Entrez le temps souhaité en heures, minutes et secondes dans les champs prévus à cet effet, puis appuyez sur Valider pour enregistrer la durée de votre minuterie.
-            </p>
-            <li>Visualisation colorée :</li>
-            <p>
-                Le cercle central représente votre temps restant. Chaque segment coloré indique une portion du compte à rebours, vous permettant de suivre l’avancement de manière visuelle et intuitive.
-            </p>
-            <li>Personnalisation des couleurs :</li>
-            <p>
-                Vous pouvez choisir les couleurs des segments pour adapter le visuel à vos préférences ou à votre style personnel, rendant l’expérience encore plus agréable.
-            </p>
-            <li>Démarrage et pause :</li>
-            <p>
-                Appuyez sur le bouton Lecture pour lancer le compte à rebours. Vous pouvez à tout moment mettre en pause ou reprendre la minuterie selon vos besoins.
-            </p>
-            <li>Options supplémentaires :</li>
-            <p>
-                L’onglet Options vous permet de configurer des paramètres supplémentaires pour adapter le minuteur à votre utilisation spécifique.
-            </p>
-        </ul>       
-    </div>
+<main id="contenu">
+<h1>Les activités</h1>
+    <nav class="chips" aria-label="Aller à une activité">
+        <a class="chip yellow" href="#planning">Mon planning</a>
+        <a class="chip blue" href="#minuteur">Minuteur</a>
+        <a class="chip peach" href="#hasard">Au hasard</a>
+        <a class="chip mint" href="#ecrire">Écrire</a>
+        <a class="chip lilac" href="#quizzy">Quizzy</a>
+        <a class="chip pink" href="#calcul">Calcul et monnaie</a>
+        <a class="chip cyan" href="#motricite">Motricité</a>
+        <a class="chip green" href="#jeux">Jeux</a>
+    </nav>
 
-    <div class="section">
-        <h2>Dès Aléatoire – Lancer les dès de façons ludiques</h2>
-        <p>
-            Notre application intègre un système de dés aléatoires conçu pour vous permettre de générer des nombres aléatoires de manière ludique et intuitive. Voici comment il fonctionne :
-        </p>
-        <ul>
-            <li>Réglage du nombre de dés :</li>
-            <p>
-                Ajouter ou supprimer le nombre de dés souhaité à l'aide des "+" et "-", puis appuyez sur les dés pour lancer le tirage.
-            </p>
-            <li>Visualisation colorée :</li>
-            <p>
-                A chaque apparition de dès la couleurs de celui-ci changera dans les couleurs de l'arc en ciel.
-            </p>
-            <li>Choix de la tranche de nombre aléatoires :</li>
-            <p>
-                Sélectionnez la tranche de nombres souhaitée (par exemple, entre 1 et 6 pour un dé standard).
-            </p>
-        </ul>       
-    </div>
-</div>
+    <section class="card activity" id="planning" aria-labelledby="titre-planning">
+        <div class="activity-title">
+            <span class="badge yellow"><img src="img/icones/planning.png" alt="" width="40" height="40"></span>
+            <h2 id="titre-planning">Mon planning</h2>
+        </div>
+        <p>Une semaine type du lundi au vendredi pour chaque élève, pour savoir ce qui se passe maintenant et ce qui vient ensuite.</p>
+        <ul class="list">
+            <li>Plusieurs élèves, chacun avec sa semaine.</li>
+            <li>Des heures de début et de fin libres.</li>
+            <li>Les matières scolaires avec leurs pictogrammes, et la possibilité d’en créer.</li>
+            <li>« Maintenant » et « Ensuite » suivent l’horloge, avec une barre qui montre le temps écoulé.</li>
+            <li>L’élève coche ce qui est fait ; tout se décoche le lendemain.</li>
+        </ul>
+        <div class="shots">
+            <figure class="phone"><img src="img/captures/planning.png" alt="La journée d’Emma : français en cours, avec une barre de temps" width="540" height="1110" loading="lazy"></figure>
+            <figure class="phone"><img src="img/captures/matieres.png" alt="Choix de la matière d’une nouvelle activité" width="540" height="1110" loading="lazy"></figure>
+        </div>
+    </section>
+
+    <section class="card activity" id="minuteur" aria-labelledby="titre-minuteur">
+        <div class="activity-title">
+            <span class="badge blue"><img src="img/icones/minuteur.png" alt="" width="40" height="40"></span>
+            <h2 id="titre-minuteur">Minuteur</h2>
+        </div>
+        <p>Un anneau de points qui s’éteignent un à un : le temps restant se voit sans savoir lire l’heure.</p>
+        <ul class="list">
+            <li>Des durées prêtes à l’emploi, ou réglées à la seconde près.</li>
+            <li>Les points se colorient un par un ou tous ensemble.</li>
+            <li>Sens horaire ou antihoraire.</li>
+            <li>L’écran reste allumé pendant le décompte.</li>
+        </ul>
+        <div class="shots">
+            <figure class="phone"><img src="img/captures/minuteur.png" alt="Minuteur réglé sur 10 minutes, entouré de points bleus" width="540" height="1110" loading="lazy"></figure>
+            <figure class="phone"><img src="img/captures/couleurs.png" alt="Choix de la couleur des points du minuteur" width="540" height="1110" loading="lazy"></figure>
+        </div>
+    </section>
+
+    <section class="card activity" id="hasard" aria-labelledby="titre-hasard">
+        <div class="activity-title">
+            <span class="badge peach"><img src="img/icones/hasard.png" alt="" width="40" height="40"></span>
+            <h2 id="titre-hasard">Au hasard</h2>
+        </div>
+        <p>Pour choisir une activité, un tour de parole ou un nombre.</p>
+        <ul class="list">
+            <li>Des dés, entre les deux nombres de votre choix.</li>
+            <li>Une roue avec vos propres propositions.</li>
+            <li>Le résultat de la roue se garde ou se retire.</li>
+            <li>Les listes de propositions s’enregistrent.</li>
+        </ul>
+        <div class="shots">
+            <figure class="phone"><img src="img/captures/des.png" alt="Huit dés lancés et un dé en attente" width="540" height="1110" loading="lazy"></figure>
+            <figure class="phone"><img src="img/captures/roue.png" alt="La roue avec sept propositions : lecture, dessin, calcul mental…" width="540" height="1110" loading="lazy"></figure>
+        </div>
+    </section>
+
+    <section class="card activity" id="ecrire" aria-labelledby="titre-ecrire">
+        <div class="activity-title">
+            <span class="badge mint"><img src="img/icones/ecrire.png" alt="" width="40" height="40"></span>
+            <h2 id="titre-ecrire">Écrire</h2>
+        </div>
+        <p>L’élève trace le modèle au doigt ou au stylet, en français ou en anglais. Cette activité s’utilise à l’horizontale.</p>
+        <ul class="list">
+            <li>Majuscules, minuscules, chiffres et mots.</li>
+            <li>« Écrire mon mot » pour tracer le prénom ou un mot de la leçon.</li>
+            <li>Un bouton « Écouter » sur les modèles qui ont un son.</li>
+            <li>Plusieurs couleurs, et les modèles réussis restent marqués.</li>
+        </ul>
+        <div class="shots">
+            <figure class="wide"><img src="img/captures/ecrire.png" alt="Choix de la série : ABC, abc, 123 ou Mots" width="1400" height="764" loading="lazy"></figure>
+            <figure class="wide"><img src="img/captures/tracer.png" alt="Tracé de la lettre A au doigt" width="1400" height="764" loading="lazy"></figure>
+        </div>
+    </section>
+
+    <section class="card activity" id="quizzy" aria-labelledby="titre-quizzy">
+        <div class="activity-title">
+            <span class="badge lilac"><img src="img/icones/quiz.png" alt="" width="40" height="40"></span>
+            <h2 id="titre-quizzy">Quizzy</h2>
+        </div>
+        <p>L’adulte crée une salle, les élèves la rejoignent avec un code depuis leur appareil, sur le même réseau Wi-Fi.</p>
+        <ul class="list">
+            <li>Vos propres questions, à quatre réponses.</li>
+            <li>Chaque réponse a une forme en plus de sa couleur.</li>
+            <li>Un score à la fin de la partie.</li>
+            <li>Sans compte et sans connexion à un serveur extérieur.</li>
+        </ul>
+        <div class="shots">
+            <figure class="phone"><img src="img/captures/salle.png" alt="La salle créée avec son code et les questions à jouer" width="540" height="1110" loading="lazy"></figure>
+            <figure class="phone"><img src="img/captures/question.png" alt="Une question avec quatre réponses repérées par des formes" width="540" height="1110" loading="lazy"></figure>
+        </div>
+    </section>
+
+    <section class="card activity" id="calcul" aria-labelledby="titre-calcul">
+        <div class="activity-title">
+            <span class="badge pink"><img src="img/icones/calcul.png" alt="" width="40" height="40"></span>
+            <h2 id="titre-calcul">Calcul et monnaie</h2>
+        </div>
+        <p>Trois niveaux, des réponses que l’on peut reprendre et des messages encourageants.</p>
+        <ul class="list">
+            <li>Compter une somme et rendre la monnaie avec des pièces et des billets.</li>
+            <li>Additions, soustractions et multiplications avec des jetons à toucher et à barrer.</li>
+            <li>Les tables, à consulter puis à travailler.</li>
+        </ul>
+        <div class="shots">
+            <figure class="phone"><img src="img/captures/monnaie.png" alt="Exercice : rendre la monnaie sur un cahier" width="540" height="1110" loading="lazy"></figure>
+            <figure class="phone"><img src="img/captures/tables.png" alt="Choix de la table de multiplication" width="540" height="1110" loading="lazy"></figure>
+        </div>
+    </section>
+
+    <section class="card activity" id="motricite" aria-labelledby="titre-motricite">
+        <div class="activity-title">
+            <span class="badge cyan"><img src="img/icones/motricite.png" alt="" width="40" height="40"></span>
+            <h2 id="titre-motricite">Motricité</h2>
+        </div>
+        <p>Au doigt ou au stylet. Une grille permet de choisir un niveau et de retrouver ceux déjà réussis.</p>
+        <ul class="list">
+            <li>50 labyrinthes, de très simples à très détaillés.</li>
+            <li>50 niveaux de couleurs à relier sans croiser les traits.</li>
+            <li>50 dessins à découvrir en reliant les points dans l’ordre.</li>
+            <li>12 chemins à suivre et des cibles à attraper, en trois tailles.</li>
+        </ul>
+        <div class="shots">
+            <figure class="phone"><img src="img/captures/labyrinthe.png" alt="Le labyrinthe numéro 50" width="540" height="1110" loading="lazy"></figure>
+            <figure class="phone"><img src="img/captures/niveaux.png" alt="La grille des 50 niveaux, les réussis en ronds pleins" width="540" height="1110" loading="lazy"></figure>
+            <figure class="phone"><img src="img/captures/points.png" alt="Vingt points numérotés à relier" width="540" height="1110" loading="lazy"></figure>
+        </div>
+    </section>
+
+    <section class="card activity" id="jeux" aria-labelledby="titre-jeux">
+        <div class="activity-title">
+            <span class="badge green"><img src="img/icones/jeux.png" alt="" width="40" height="40"></span>
+            <h2 id="titre-jeux">Jeux</h2>
+        </div>
+        <p>Des moments calmes avec des dessins simples, chacun avec trois réglages.</p>
+        <ul class="list">
+            <li>Puzzle de 4, 9 ou 16 pièces.</li>
+            <li>Lettres à remettre dans l’ordre : un mot ou l’alphabet.</li>
+            <li>Memory de 3, 6 ou 8 paires.</li>
+            <li>Une image à nettoyer en frottant avec le doigt.</li>
+        </ul>
+        <div class="shots">
+            <figure class="phone"><img src="img/captures/puzzle.png" alt="Puzzle de quatre pièces avec son modèle en pâle" width="540" height="1110" loading="lazy"></figure>
+            <figure class="phone"><img src="img/captures/memory.png" alt="Memory : une paire de fleurs trouvée" width="540" height="1110" loading="lazy"></figure>
+            <figure class="phone"><img src="img/captures/nettoyer.png" alt="Image à moitié nettoyée" width="540" height="1110" loading="lazy"></figure>
+        </div>
+    </section>
+</main>
 
 <footer>
-    © 2026 Assistant Éducatif – Tous droits réservés
+    <p>© 2026 Assistant Éducatif – Tous droits réservés</p>
+    <p><a href="changelog.html">Versions</a> · <a href="privacy.html">Confidentialité</a> · <a href="fonts/OFL.txt">Licence de la police</a></p>
 </footer>
 
 </body>

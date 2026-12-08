@@ -2,51 +2,121 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Assistant Éducatif - Accueil</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant Éducatif – Application pour AESH et enseignants</title>
+    <meta name="description" content="Application Android pour accompagner les élèves : planning, minuteur, écriture, calcul, motricité et jeux. Sans publicité.">
+    <meta name="theme-color" content="#F3F7F4">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<a class="skip" href="#contenu">Aller au contenu</a>
+
 <header>
-    <h1>Assistant Éducatif</h1>
-    <nav>
-        <a href="index.html">Accueil</a>
-        <a href="features.html">Fonctionnalités</a>
-        <a href="help.html">Aide</a>
-        <a href="contact.html">Contact</a>
-        <a href="privacy.html">Confidentialité</a>
+    <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="" width="40" height="40">
+        Assistant Éducatif
+    </a>
+    <nav aria-label="Pages du site">
+        <ul>
+            <li><a href="index.html" aria-current="page">Accueil</a></li>
+            <li><a href="features.html">Activités</a></li>
+            <li><a href="help.html">Aide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Confidentialité</a></li>
+        </ul>
     </nav>
 </header>
 
-<div class="container">
-    <p>
-        <strong>Assistant Éducatif</strong> est une application Android conçue pour aider
-        les AESH et les professionnels de l'éducation dans leur accompagnement quotidien.
-    </p>
+<main id="contenu">
+<section class="hero">
+        <div>
+            <h1>Accompagner chaque élève, simplement.</h1>
+            <p class="lead">Assistant Éducatif réunit sur un téléphone ou une tablette Android les outils du quotidien des AESH et des enseignants.</p>
+            <a class="button" href="features.html">Découvrir les activités</a>
+        </div>
+        <figure class="phone"><img src="img/captures/menu.png" alt="Le menu de l’application avec ses huit activités" width="540" height="1110" loading="lazy"></figure>
+    </section>
 
-    <div class="section">
-        <h2>À qui s’adresse l’application ?</h2>
-        <p>
-            AESH, enseignants et personnels éducatifs accompagnant des élèves à besoins
-            éducatifs particuliers.
-        </p>
-    </div>
-
-    <div class="section">
-        <h2>Fonctionnalités clés</h2>
-        <ul>
-            <li>Suivi personnalisé des élèves</li>
-            <li>Organisation du temps scolaire</li>
-            <li>Interface simple et accessible</li>
+    <section aria-labelledby="activites">
+        <h2 id="activites">Huit activités</h2>
+        <ul class="tiles">
+        <li>
+            <a class="tile yellow" href="features.html#planning">
+                <img src="img/icones/planning.png" alt="" width="56" height="56">
+                <strong>Mon planning</strong>
+                <span>La semaine de chaque élève, heure par heure.</span>
+            </a>
+        </li>
+        <li>
+            <a class="tile blue" href="features.html#minuteur">
+                <img src="img/icones/minuteur.png" alt="" width="56" height="56">
+                <strong>Minuteur</strong>
+                <span>Le temps qui reste, visible d’un coup d’œil.</span>
+            </a>
+        </li>
+        <li>
+            <a class="tile peach" href="features.html#hasard">
+                <img src="img/icones/hasard.png" alt="" width="56" height="56">
+                <strong>Au hasard</strong>
+                <span>Des dés et une roue pour décider sans discuter.</span>
+            </a>
+        </li>
+        <li>
+            <a class="tile mint" href="features.html#ecrire">
+                <img src="img/icones/ecrire.png" alt="" width="56" height="56">
+                <strong>Écrire</strong>
+                <span>Tracer lettres, chiffres et mots au doigt.</span>
+            </a>
+        </li>
+        <li>
+            <a class="tile lilac" href="features.html#quizzy">
+                <img src="img/icones/quiz.png" alt="" width="56" height="56">
+                <strong>Quizzy</strong>
+                <span>Un quiz à plusieurs sur le Wi-Fi de la classe.</span>
+            </a>
+        </li>
+        <li>
+            <a class="tile pink" href="features.html#calcul">
+                <img src="img/icones/calcul.png" alt="" width="56" height="56">
+                <strong>Calcul et monnaie</strong>
+                <span>Monnaie, opérations et tables, sans chronomètre.</span>
+            </a>
+        </li>
+        <li>
+            <a class="tile cyan" href="features.html#motricite">
+                <img src="img/icones/motricite.png" alt="" width="56" height="56">
+                <strong>Motricité</strong>
+                <span>Cinq jeux pour le geste, plus de 150 niveaux.</span>
+            </a>
+        </li>
+        <li>
+            <a class="tile green" href="features.html#jeux">
+                <img src="img/icones/jeux.png" alt="" width="56" height="56">
+                <strong>Jeux</strong>
+                <span>Puzzle, lettres, memory et image à nettoyer.</span>
+            </a>
+        </li>
         </ul>
-    </div>
+    </section>
 
-    <a href="features.html" class="button">Voir toutes les fonctionnalités</a>
-</div>
+    <section class="card" aria-labelledby="eleves">
+        <h2 id="eleves">Pensée pour les élèves</h2>
+        <p>Conçue pour des élèves du primaire et du collège, notamment avec des troubles de l’attention, du spectre de l’autisme ou DYS.</p>
+        <ul class="list">
+            <li>La police Atkinson Hyperlegible, dessinée pour distinguer les lettres.</li>
+            <li>De gros boutons, des écrans calmes, sans animation inutile.</li>
+            <li>La couleur n’est jamais le seul repère.</li>
+            <li>Pas de chronomètre dans le calcul, la motricité et les jeux, et des erreurs signalées avec douceur.</li>
+            <li>Sans publicité et sans compte à créer.</li>
+        </ul>
+    </section>
+</main>
 
 <footer>
-    © 2026 Assistant Éducatif – Tous droits réservés
+    <p>© 2026 Assistant Éducatif – Tous droits réservés</p>
+    <p><a href="changelog.html">Versions</a> · <a href="privacy.html">Confidentialité</a> · <a href="fonts/OFL.txt">Licence de la police</a></p>
 </footer>
 
 </body>
